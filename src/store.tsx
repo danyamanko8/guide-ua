@@ -116,7 +116,7 @@ function useStoreValue() {
     return {
       patch, play, pause, runDemo, stopDemo,
       toast: (text: string) => set(c => say(c, text)),
-      setTab: (tab: Tab) => { pause(); patch({ tab }) },
+      setTab: (tab: Tab) => { pause(); patch({ tab, toast: null }) },
       setOffline: (v: boolean) => set(c => setOffline(c, v)),
       build: () => set(build),
       book: (id: string) => set(c => book(c, id)),

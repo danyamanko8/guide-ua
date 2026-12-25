@@ -64,7 +64,7 @@ export function PhoneApp({ framed }: { framed: boolean }) {
         {TABS.map(([v, label, Icon]) => <BottomNavigationAction key={v} value={v} label={label} icon={<Icon />} />)}
       </BottomNavigation>
       <Snackbar key={s.toast?.id} open={!!s.toast && !(framed && s.step !== null)} autoHideDuration={2800} onClose={(_, why) => why !== 'clickaway' && patch({ toast: null })} anchorOrigin={{ vertical: 'top', horizontal: 'center' }}
-        sx={{ position: 'absolute', top: `${s.offline ? 100 : 66}px !important`, left: '12px !important', right: '12px !important', transform: 'none !important', zIndex: 20, pointerEvents: 'none' }}>
+        sx={{ position: 'absolute', top: `${66 + (s.offline ? 34 : 0) + (s.alert && s.tab !== 'safe' ? 42 : 0)}px !important`, left: '12px !important', right: '12px !important', transform: 'none !important', zIndex: 20, pointerEvents: 'none' }}>
         <Alert severity="success" variant="filled" icon={false} sx={{ width: '100%', borderRadius: '14px', bgcolor: 'text.primary', color: 'background.paper', fontWeight: 550, py: 0.25 }}>{s.toast?.text}</Alert>
       </Snackbar>
       <PremiumSheet container={root} />
