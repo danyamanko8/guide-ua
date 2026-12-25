@@ -1,0 +1,15 @@
+:root {
+  --land: #edf1e6; --field: #e3ead4; --field2: #f3efdb; --wood: #cfe0c4; --cliff: #dccfae; --cliff-line: #c5b48c;
+  --water: #a5d2de; --water-deep: #8cc3d3; --road: #ffffff; --road-case: #d3d9cc; --house: #dcd5c6; --contour: #d5ddc7; --tree: #b7cfa9;
+}
+.dark {
+  --land: #15201c; --field: #19271f; --field2: #1e2820; --wood: #1a3228; --cliff: #353123; --cliff-line: #4b4530;
+  --water: #1c4754; --water-deep: #255a69; --road: #3a4a45; --road-case: #0f1815; --house: #2c3833; --contour: #22312a; --tree: #27443a;
+}
+html, body, #root { height: 100%; }
+body { margin: 0; overscroll-behavior: none; }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes pulse { 0% { transform: scale(.6); opacity: .55; } 100% { transform: scale(2.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,46 @@
+{
+  "castle-uk": {
+    "duration": 13.34,
+    "marks": [
+      0.12,
+      6.6
+    ]
+  },
+  "castle-en": {
+    "duration": 13.32,
+    "marks": [
+      0.12,
+      7.48
+    ]
+  },
+  "bakota-uk": {
+    "duration": 14.93,
+    "marks": [
+      0.12,
+      4.9,
+      11.77
+    ]
+  },
+  "bakota-en": {
+    "duration": 15.06,
+    "marks": [
+      0.12,
+      5.24,
+      12.01
+    ]
+  },
+  "horaivka-uk": {
+    "duration": 9.04,
+    "marks": [
+      0.12,
+      2.7
+    ]
+  },
+  "horaivka-en": {
+    "duration": 8.74,
+    "marks": [
+      0.12,
+      3.28
+    ]
+  }
+}
