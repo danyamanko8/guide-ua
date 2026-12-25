@@ -64,8 +64,8 @@ export const SCENARIO: { text: string; run: (s: State) => State }[] = [
   { text: 'Аудіогід про Бакоту', run: s => ({ ...s, tab: 'guide', guide: 1, progress: 0 }) },
   { text: 'Тривога: застосунок веде до найближчого укриття', run: s => ({ ...s, tab: 'safe', alert: true }) },
   { text: 'Мережа з’явилась. Бронюємо локальні сервіси', run: s => ({ ...setOffline(s, false), alert: false, tab: 'serv', filter: 'all' }) },
-  { text: 'Столик у кав’ярні-партнері заброньовано', run: s => book(s, 'cafe') },
-  { text: 'Запис на майстер-клас у малій громаді', run: s => book(s, 'pottery') },
+  { text: 'Столик у кав’ярні-партнері заброньовано', run: s => book({ ...s, filter: 'pl' }, 'cafe') },
+  { text: 'Запис на майстер-клас у малій громаді', run: s => book({ ...s, filter: 'cm' }, 'pottery') },
   { text: 'Бали, комісію й покази в кабінеті партнера оновлено', run: s => s },
 ]
 const STEP_MS = 4000
