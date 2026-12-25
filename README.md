@@ -26,3 +26,7 @@ React, Material UI, Vite. Кожен push у `main` публікує сторі�
 Записи в `src/audio` створено синтезом мовлення: українською [HolosTTS](https://huggingface.co/patriotyk/HolosTTS) (MIT), англійською [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). `timing.json` зберігає тривалість запису й секунду, з якої починається кожне речення.
 
 Розробник: Несторишен Ігор, Хмельницький національний університет.
+
+## Прев'ю посилання
+
+`public/og.png` (1200×630) знято зі сторінки `og/`: `npx vite`, відкрити `/og/` у вікні 1200×630 і зробити знімок.
